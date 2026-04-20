@@ -40,7 +40,14 @@ The system includes an interactive GUI built with PyQt5 for real-time video proc
 7. Real-time visualization in GUI
 
 ---
-## Download the models from:
+## Models
+
+Download the required models:
+
+### 1. Facial landmarks model (dlib)
 http://dlib.net/files/shape_predictor_68_face_landmarks.dat.bz2
 
-https://huggingface.co/Yazan1997/eye-gaze-models/blob/main/speech_type_classifier.h5
+### 2. Speech classification model
+https://huggingface.co/Yazan1997/eye-gaze-models/resolve/main/speech_type_classifier.h5
+
+Place both files inside the `models/` directory before running the project.
