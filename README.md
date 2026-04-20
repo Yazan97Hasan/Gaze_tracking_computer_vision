@@ -41,5 +41,3 @@ The system includes an interactive GUI built with PyQt5 for real-time video proc
 
 ---
 
-## 🎥 Demo
-Add your demo link here (LinkedIn / YouTube / video file):
